@@ -1,0 +1,197 @@
+{
+  "app_version": "2.0.0",
+  "trained_at": "2026-12-30T20:18:09.649714+00:00",
+  "sklearn_version": "1.9.1",
+  "model_id": "extra_trees_eng",
+  "model_name": "Extra Trees (Tuned + Engineered)",
+  "model_size_mb": 11.29,
+  "uses_engineered_features": true,
+  "cleaning_report": {
+    "initial_rows": 5000,
+    "final_rows": 4998,
+    "duplicates_removed": 2,
+    "negative_activity_clipped": 10,
+    "missing_values": 0
+  },
+  "holdout_metrics": {
+    "r2": 0.8993,
+    "rmse": 0.424,
+    "mae": 0.3012,
+    "residual_std": 0.4231,
+    "p90_abs_error": 0.6629
+  },
+  "cv_metrics": {
+    "id": "extra_trees_eng",
+    "name": "Extra Trees (Tuned + Engineered)",
+    "uses_engineered_features": true,
+    "cv_r2_mean": 0.8954,
+    "cv_r2_std": 0.0084,
+    "cv_rmse_mean": 0.4122,
+    "cv_mae_mean": 0.2987,
+    "cv_time_sec": 6.21
+  },
+  "leaderboard": [
+    {
+      "id": "extra_trees_eng",
+      "name": "Extra Trees (Tuned + Engineered)",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.8954,
+      "cv_r2_std": 0.0084,
+      "cv_rmse_mean": 0.4122,
+      "cv_mae_mean": 0.2987,
+      "cv_time_sec": 6.21
+    },
+    {
+      "id": "baseline_rf_raw",
+      "name": "Random Forest (Original Baseline)",
+      "uses_engineered_features": false,
+      "cv_r2_mean": 0.8784,
+      "cv_r2_std": 0.0084,
+      "cv_rmse_mean": 0.4445,
+      "cv_mae_mean": 0.3278,
+      "cv_time_sec": 17.06
+    },
+    {
+      "id": "rf_tuned_eng",
+      "name": "Random Forest (Tuned + Engineered)",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.8475,
+      "cv_r2_std": 0.0114,
+      "cv_rmse_mean": 0.4979,
+      "cv_mae_mean": 0.3783,
+      "cv_time_sec": 12.15
+    },
+    {
+      "id": "hgb_eng",
+      "name": "HistGradientBoosting Regressor",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.8329,
+      "cv_r2_std": 0.013,
+      "cv_rmse_mean": 0.521,
+      "cv_mae_mean": 0.4027,
+      "cv_time_sec": 3.2
+    },
+    {
+      "id": "ensemble_voting",
+      "name": "Stacked Ensemble (HGB + GBR + Ridge)",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.8193,
+      "cv_r2_std": 0.0118,
+      "cv_rmse_mean": 0.542,
+      "cv_mae_mean": 0.4234,
+      "cv_time_sec": 16.04
+    },
+    {
+      "id": "gbr_eng",
+      "name": "Gradient Boosting Regressor",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.8114,
+      "cv_r2_std": 0.0115,
+      "cv_rmse_mean": 0.5538,
+      "cv_mae_mean": 0.4326,
+      "cv_time_sec": 9.4
+    },
+    {
+      "id": "ridge_eng",
+      "name": "Ridge Regression (Linear)",
+      "uses_engineered_features": true,
+      "cv_r2_mean": 0.7317,
+      "cv_r2_std": 0.0136,
+      "cv_rmse_mean": 0.6608,
+      "cv_mae_mean": 0.5243,
+      "cv_time_sec": 8.67
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "Avg_Daily_Usage_Hours",
+      "importance": 0.4333,
+      "raw_mse_delta": 0.78774
+    },
+    {
+      "feature": "Sleep_Hours_Per_Night",
+      "importance": 0.2011,
+      "raw_mse_delta": 0.3656
+    },
+    {
+      "feature": "Country",
+      "importance": 0.0626,
+      "raw_mse_delta": 0.11381
+    },
+    {
+      "feature": "Stress_Level",
+      "importance": 0.0564,
+      "raw_mse_delta": 0.10247
+    },
+    {
+      "feature": "Most_Used_Platform",
+      "importance": 0.0516,
+      "raw_mse_delta": 0.09389
+    },
+    {
+      "feature": "Daily_Unlocks",
+      "importance": 0.039,
+      "raw_mse_delta": 0.07087
+    },
+    {
+      "feature": "Study_Hours",
+      "importance": 0.0358,
+      "raw_mse_delta": 0.06511
+    },
+    {
+      "feature": "Academic_Level",
+      "importance": 0.0284,
+      "raw_mse_delta": 0.05154
+    },
+    {
+      "feature": "Purpose_Of_Use",
+      "importance": 0.0277,
+      "raw_mse_delta": 0.05031
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.0249,
+      "raw_mse_delta": 0.04525
+    },
+    {
+      "feature": "Physical_Activity_Hours",
+      "importance": 0.0237,
+      "raw_mse_delta": 0.04303
+    },
+    {
+      "feature": "Age",
+      "importance": 0.0156,
+      "raw_mse_delta": 0.02836
+    }
+  ],
+  "baseline_row": {
+    "Age": 21,
+    "Gender": "Male",
+    "Country": "Other",
+    "Academic_Level": "Undergraduate",
+    "Most_Used_Platform": "Instagram",
+    "Purpose_Of_Use": "Entertainment",
+    "Avg_Daily_Usage_Hours": 5.0,
+    "Daily_Unlocks": 171,
+    "Study_Hours": 2.8,
+    "Physical_Activity_Hours": 1.7,
+    "Sleep_Hours_Per_Night": 6.6,
+    "Stress_Level": "Very High"
+  },
+  "baseline_score": 5.85,
+  "target_stats": {
+    "mean": 6.23,
+    "median": 6.1,
+    "std": 1.28,
+    "min": 3.6,
+    "max": 9.4
+  },
+  "engineered_features": [
+    "Screen_To_Sleep_Ratio",
+    "Screen_To_Study_Ratio",
+    "Unlocks_Per_Usage_Hour",
+    "Active_Recovery_Score",
+    "Wellness_Balance_Index",
+    "Stress_Numeric"
+  ]
+}

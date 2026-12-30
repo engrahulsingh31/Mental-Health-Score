@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mansik AI — Premium AI-powered Student Mental Health Score Predictor, Explainable Analytics, Mood Tracker, Daily Journal & Wellness Coach." />
+  <title>Mansik AI — Mental Health Intelligence &amp; Wellness Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <div class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36">
+                <stop offset="0%" stop-color="#0D9488" />
+                <stop offset="55%" stop-color="#14B8A6" />
+                <stop offset="100%" stop-color="#6366F1" />
+              </linearGradient>
+            </defs>
+            <rect width="36" height="36" rx="11" fill="url(#brandGrad)" />
+            <path d="M9 21.5C11.5 14 14 14 16.5 21.5C18.5 10.5 21 10.5 23 20.5C24.4 16 26 16.5 27.5 18.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Mansik <em>AI</em></span>
+          <span class="brand-tag">Wellness Intelligence</span>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="side-nav">
+        <button class="nav-item active" data-route="overview" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-route="predictor" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 2a9 9 0 0 1 9 9c0 3-1.5 5.5-3.8 7.1"/><path d="M3 11a9 9 0 0 1 18 0"/><path d="M12 12l4-4"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M6 19h12"/></svg>
+          <span>Score Predictor</span>
+          <span class="nav-pill">ML</span>
+        </button>
+        <button class="nav-item" data-route="analytics" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19h16"/><path d="M7 15v-4"/><path d="M12 15V7"/><path d="M17 15v-6"/></svg>
+          <span>Analytics</span>
+        </button>
+        <div class="nav-divider">Wellness Suite</div>
+        <button class="nav-item" data-route="mood" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 2 3.5 2 3.5-2 3.5-2"/><circle cx="9" cy="10" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Mood Tracker</span>
+        </button>
+        <button class="nav-item" data-route="journal" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h5"/></svg>
+          <span>Daily Journal</span>
+        </button>
+        <button class="nav-item" data-route="wellness" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21c4.5-3.2 7-6.8 7-10.5A4.5 4.5 0 0 0 12 7a4.5 4.5 0 0 0-7 3.5C5 14.2 7.5 17.8 12 21z"/></svg>
+          <span>Goals &amp; Breathe</span>
+        </button>
+        <button class="nav-item" data-route="coach" type="button">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12a8 8 0 0 1-8 8H7l-4 2 1.2-3.6A8 8 0 1 1 21 12z"/><path d="M9.5 11h.01"/><path d="M12.5 11h.01"/><path d="M15.5 11h.01"/></svg>
+          <span>AI Coach</span>
+          <span class="nav-pill ai">AI</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="account-card" id="account-btn" title="Account &amp; Profile">
+          <span class="avatar-dot" id="account-avatar">G</span>
+          <div class="status-meta">
+            <strong id="account-name">Guest Mode</strong>
+            <span id="account-sub">Sign in for private sync</span>
+          </div>
+        </button>
+        <div class="status-card" id="api-status-card">
+          <span class="status-dot" id="api-status-dot"></span>
+          <div class="status-meta">
+            <strong id="api-status-title">Connecting…</strong>
+            <span id="api-status-sub">Checking ML engine</span>
+          </div>
+        </div>
+        <div class="sidebar-tools">
+          <button type="button" class="tool-btn" id="export-btn" title="Export your data as JSON">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 19h14"/></svg>
+            JSON
+          </button>
+          <button type="button" class="tool-btn" id="pdf-report-btn" title="Download Weekly PDF Report">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h2"/></svg>
+            PDF
+          </button>
+        </div>
+        <button type="button" class="tool-btn danger" id="reset-data-btn" title="Clear local database records">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/></svg>
+          Clear My Data
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand">
+            <span class="brand-name">Mansik <em>AI</em></span>
+          </div>
+          <div>
+            <h1 class="page-title" id="page-title">Wellness Dashboard</h1>
+            <p class="page-subtitle" id="page-subtitle">Your live mental health signal, trends, and daily habits in one place.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <button type="button" class="btn btn-soft btn-sm top-pdf-btn" id="top-pdf-btn" title="Download Weekly PDF Report">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            <span>Weekly PDF</span>
+          </button>
+          <button type="button" class="btn btn-primary btn-sm quick-predict-btn" id="quick-predict-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+            <span>New Score Check</span>
+          </button>
+          <button type="button" class="btn btn-soft btn-sm" id="top-auth-btn">Sign In</button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="main-content">
+        <!-- ===================== OVERVIEW VIEW ===================== -->
+        <section class="view active" id="view-overview" aria-label="Dashboard Overview">
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-head">
+                <span class="kpi-label">Latest ML Score</span>
+                <span class="kpi-badge teal" id="kpi-score-delta">—</span>
+              </div>
+              <div class="kpi-val"><span id="kpi-latest-score">—</span><small>/10</small></div>
+              <p class="kpi-foot" id="kpi-score-band">Run your first prediction</p>
+            </article>
+            <article class="kpi-card">
+              <div class="kpi-head">
+                <span class="kpi-label">14-Day Avg Mood</span>
+                <span class="kpi-badge indigo" id="kpi-mood-count">0 logs</span>
+              </div>
+              <div class="kpi-val"><span id="kpi-avg-mood">—</span><small>/5</small></div>
+              <p class="kpi-foot" id="kpi-latest-mood">Log today's mood check-in</p>
+            </article>
+            <article class="kpi-card">
+              <div class="kpi-head">
+                <span class="kpi-label">Journal Streak</span>
+                <span class="kpi-badge emerald" id="kpi-sentiment-badge">—</span>
+              </div>
+              <div class="kpi-val"><span id="kpi-journal-streak">0</span><small>days</small></div>
+              <p class="kpi-foot" id="kpi-journal-count">0 reflections saved</p>
+            </article>
+            <article class="kpi-card">
+              <div class="kpi-head">
+                <span class="kpi-label">Daily Goals</span>
+                <span class="kpi-badge amber" id="kpi-goal-streak">0d best</span>
+              </div>
+              <div class="kpi-val"><span id="kpi-goals-done">0</span><small id="kpi-goals-total">/0</small></div>
+              <p class="kpi-foot">Completed today</p>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <article class="card hero-signal-card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Live Signal</span>
+                  <h2>Mental Health Baseline</h2>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" data-goto="predictor">Open Predictor →</button>
+              </div>
+              <div class="hero-signal-body">
+                <div class="gauge-wrap" id="overview-gauge"></div>
+                <div class="hero-signal-info">
+                  <div class="signal-band-pill" id="overview-band-pill">No Reading Yet</div>
+                  <p id="overview-signal-summary">Complete a 30-second wellness check to unlock your explainable ML score, confidence range, and personalized action plan.</p>
+                  <div class="mini-actions">
+                    <button type="button" class="btn btn-primary btn-sm" data-goto="predictor">Predict Score</button>
+                    <button type="button" class="btn btn-soft btn-sm" data-goto="coach">Ask AI Coach</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Benchmark</span>
+                  <h2>Your Habits vs Dataset Avg</h2>
+                </div>
+              </div>
+              <div class="chart-box" id="overview-radar-chart"></div>
+            </article>
+
+            <article class="card span-2">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Personal Insights &amp; Weekly Progress</span>
+                  <h2>Your 7-Day Wellness Summary</h2>
+                </div>
+                <button type="button" class="btn btn-soft btn-sm" id="overview-pdf-btn">Download Weekly PDF ↓</button>
+              </div>
+              <div class="progress-strip" id="overview-progress-strip"></div>
+              <div class="insights-grid" id="overview-insights-grid"></div>
+            </article>
+
+            <article class="card span-2">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Progress</span>
+                  <h2>Score &amp; Mood Trajectory</h2>
+                </div>
+                <div class="legend-inline">
+                  <span><i class="dot teal"></i>ML Score (0–10)</span>
+                  <span><i class="dot indigo"></i>Mood (scaled 0–10)</span>
+                </div>
+              </div>
+              <div class="chart-box chart-tall" id="overview-trend-chart"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Recent</span>
+                  <h2>Activity Timeline</h2>
+                </div>
+              </div>
+              <div class="timeline" id="overview-activity"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Emotional Pulse</span>
+                  <h2>Top Logged Emotions</h2>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" data-goto="mood">Log Mood →</button>
+              </div>
+              <div class="chart-box" id="overview-emotions-chart"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== PREDICTOR VIEW ===================== -->
+        <section class="view" id="view-predictor" aria-label="Mental Health Score Predictor">
+          <div class="predictor-grid">
+            <article class="card form-card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">AI Assessment</span>
+                  <h2>Daily Rhythm Inputs</h2>
+                </div>
+                <div class="preset-row">
+                  <button type="button" class="chip-btn" id="preset-balanced">Balanced Student</button>
+                  <button type="button" class="chip-btn" id="preset-stressed">Exam Crunch</button>
+                </div>
+              </div>
+
+              <div class="time-budget" id="time-budget">
+                <div class="budget-top">
+                  <span>24-Hour Time Budget</span>
+                  <strong id="budget-label">0.0 / 24.0 hrs accounted</strong>
+                </div>
+                <div class="budget-bar">
+                  <span class="seg-sleep" id="bar-sleep"></span>
+                  <span class="seg-study" id="bar-study"></span>
+                  <span class="seg-screen" id="bar-screen"></span>
+                  <span class="seg-activity" id="bar-activity"></span>
+                </div>
+                <div class="budget-legend">
+                  <span><i class="dot sleep"></i>Sleep</span>
+                  <span><i class="dot study"></i>Study</span>
+                  <span><i class="dot screen"></i>Screen</span>
+                  <span><i class="dot activity"></i>Activity</span>
+                </div>
+              </div>
+
+              <form id="predict-form" novalidate>
+                <fieldset class="form-group">
+                  <legend><span class="step-num">01</span>Profile</legend>
+                  <div class="grid-3">
+                    <div class="field">
+                      <label for="age">Age</label>
+                      <input type="number" id="age" name="age" min="10" max="100" step="1" required placeholder="21" />
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="gender">Gender</label>
+                      <select id="gender" name="gender" required>
+                        <option value="" disabled selected hidden>Select</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                      </select>
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="country">Country</label>
+                      <input type="text" id="country" name="country" list="country-list" required placeholder="India" autocomplete="off" />
+                      <datalist id="country-list">
+                        <option value="India"></option>
+                        <option value="USA"></option>
+                        <option value="Canada"></option>
+                        <option value="Australia"></option>
+                        <option value="UK"></option>
+                        <option value="Germany"></option>
+                        <option value="Mexico"></option>
+                        <option value="Turkey"></option>
+                        <option value="France"></option>
+                        <option value="Other"></option>
+                      </datalist>
+                      <span class="err-msg"></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="form-group">
+                  <legend><span class="step-num">02</span>Academic &amp; Digital Habits</legend>
+                  <div class="grid-2">
+                    <div class="field">
+                      <label for="academic_level">Academic level</label>
+                      <select id="academic_level" name="academic_level" required>
+                        <option value="" disabled selected hidden>Select</option>
+                        <option value="High School">High School</option>
+                        <option value="Undergraduate">Undergraduate</option>
+                        <option value="Graduate">Graduate</option>
+                      </select>
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="most_used_platform">Most-used platform</label>
+                      <select id="most_used_platform" name="most_used_platform" required>
+                        <option value="" disabled selected hidden>Select</option>
+                        <option value="Instagram">Instagram</option>
+                        <option value="TikTok">TikTok</option>
+                        <option value="YouTube">YouTube</option>
+                        <option value="Facebook">Facebook</option>
+                        <option value="LinkedIn">LinkedIn</option>
+                        <option value="Twitter">Twitter</option>
+                        <option value="Snapchat">Snapchat</option>
+                        <option value="WhatsApp">WhatsApp</option>
+                        <option value="LINE">LINE</option>
+                        <option value="KakaoTalk">KakaoTalk</option>
+                        <option value="VKontakte">VKontakte</option>
+                        <option value="WeChat">WeChat</option>
+                      </select>
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="purpose_of_use">Primary purpose</label>
+                      <select id="purpose_of_use" name="purpose_of_use" required>
+                        <option value="" disabled selected hidden>Select</option>
+                        <option value="Education">Education</option>
+                        <option value="Networking">Networking</option>
+                        <option value="Entertainment">Entertainment</option>
+                        <option value="News">News</option>
+                      </select>
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="daily_unlocks">Daily phone unlocks</label>
+                      <input type="number" id="daily_unlocks" name="daily_unlocks" min="0" max="2000" step="1" required placeholder="e.g. 120" />
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field span-full">
+                      <label for="avg_daily_usage_hours">Daily screen time <span class="live-val" id="val-screen">4.0 hrs</span></label>
+                      <div class="slider-input">
+                        <input type="range" id="range-screen" min="0" max="14" step="0.1" value="4.0" aria-label="Daily screen time slider" />
+                        <input type="number" id="avg_daily_usage_hours" name="avg_daily_usage_hours" min="0" max="24" step="0.1" required value="4.0" />
+                      </div>
+                      <span class="err-msg"></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset class="form-group">
+                  <legend><span class="step-num">03</span>Recovery, Focus &amp; Stress</legend>
+                  <div class="grid-3">
+                    <div class="field">
+                      <label for="sleep_hours_per_night">Sleep / night (hrs)</label>
+                      <input type="number" id="sleep_hours_per_night" name="sleep_hours_per_night" min="0" max="24" step="0.1" required placeholder="7.0" />
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="study_hours">Study / day (hrs)</label>
+                      <input type="number" id="study_hours" name="study_hours" min="0" max="24" step="0.1" required placeholder="4.0" />
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field">
+                      <label for="physical_activity_hours">Activity / day (hrs)</label>
+                      <input type="number" id="physical_activity_hours" name="physical_activity_hours" min="0" max="24" step="0.1" required placeholder="1.5" />
+                      <span class="err-msg"></span>
+                    </div>
+                    <div class="field span-full">
+                      <label>Perceived stress level</label>
+                      <div class="segmented" id="stress-group" role="radiogroup" aria-label="Perceived stress level">
+                        <button type="button" class="seg-btn" data-value="Low">Low</button>
+                        <button type="button" class="seg-btn" data-value="Medium">Medium</button>
+                        <button type="button" class="seg-btn" data-value="High">High</button>
+                        <button type="button" class="seg-btn" data-value="Very High">Very High</button>
+                      </div>
+                      <input type="hidden" id="stress_level" name="stress_level" required />
+                      <span class="err-msg"></span>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <div class="form-actions">
+                  <span class="privacy-note">Stored locally in SQLite · Informational only, not a diagnosis</span>
+                  <button type="submit" class="btn btn-primary btn-lg" id="predict-submit-btn">
+                    <span class="btn-label">Analyze My Signal</span>
+                    <span class="spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </form>
+            </article>
+
+            <!-- Result Studio -->
+            <aside class="card result-studio" id="result-studio" aria-live="polite">
+              <div class="result-state" id="res-idle">
+                <div class="gauge-wrap" id="predictor-idle-gauge"></div>
+                <h3>Ready to read your signal</h3>
+                <p>Enter your daily habits to generate an explainable prediction with confidence range, feature impact breakdown, and a live What-If simulator.</p>
+              </div>
+
+              <div class="result-state" id="res-loading" hidden>
+                <div class="orb-loader"><span></span><span></span></div>
+                <h3>Running ML ensemble…</h3>
+                <p>Calculating score, local feature impacts, and personalized counterfactuals.</p>
+              </div>
+
+              <div class="result-state" id="res-error" hidden>
+                <div class="error-badge">!</div>
+                <h3 id="res-error-title">Couldn't complete prediction</h3>
+                <p id="res-error-copy">Please check your inputs and try again.</p>
+                <button type="button" class="btn btn-soft btn-sm" id="res-retry-btn">Try again</button>
+              </div>
+
+              <div class="result-state result-filled" id="res-result" hidden>
+                <div class="result-top-meta">
+                  <span class="meta-chip" id="res-model-chip">Ensemble</span>
+                  <span class="meta-chip" id="res-percentile-chip">Top —%</span>
+                </div>
+                <div class="gauge-wrap" id="predictor-result-gauge"></div>
+                <div class="score-band-title" id="res-band">—</div>
+                <div class="ci-pill" id="res-ci">90% range: —</div>
+                <p class="res-summary" id="res-summary"></p>
+
+                <div class="res-mini-stats">
+                  <div>
+                    <span>Wellness Index</span>
+                    <strong id="res-wellness-idx">—</strong>
+                  </div>
+                  <div>
+                    <span>Time Accounted</span>
+                    <strong id="res-budget">—</strong>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Deep Result Panels: Explainability + What-If + Recommendations -->
+          <div class="deep-results" id="deep-results" hidden>
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">SHAP Explainable AI</span>
+                  <h2>Shapley Feature Impacts</h2>
+                </div>
+                <span class="hint-pill" id="shap-base-pill">Base E[f(X)]: —</span>
+              </div>
+              <div class="chart-box" id="explain-waterfall-chart"></div>
+            </article>
+
+            <article class="card whatif-card">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Interactive Simulator</span>
+                  <h2>What-If Lab</h2>
+                </div>
+                <div class="whatif-delta" id="whatif-delta">Δ 0.00</div>
+              </div>
+              <div class="whatif-score-bar">
+                <div>
+                  <span>Projected Score</span>
+                  <strong id="whatif-score">—</strong>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="whatif-reset-btn">Reset to mine</button>
+              </div>
+              <div class="whatif-controls">
+                <label class="wi-row">
+                  <span>Sleep / night <strong id="wi-sleep-val">7.0h</strong></span>
+                  <input type="range" id="wi-sleep" min="3.5" max="10" step="0.1" />
+                </label>
+                <label class="wi-row">
+                  <span>Daily screen time <strong id="wi-screen-val">4.0h</strong></span>
+                  <input type="range" id="wi-screen" min="0.5" max="10" step="0.1" />
+                </label>
+                <label class="wi-row">
+                  <span>Phone unlocks <strong id="wi-unlocks-val">120</strong></span>
+                  <input type="range" id="wi-unlocks" min="20" max="280" step="5" />
+                </label>
+                <label class="wi-row">
+                  <span>Physical activity <strong id="wi-activity-val">1.5h</strong></span>
+                  <input type="range" id="wi-activity" min="0" max="4" step="0.1" />
+                </label>
+                <label class="wi-row">
+                  <span>Study hours <strong id="wi-study-val">3.5h</strong></span>
+                  <input type="range" id="wi-study" min="0" max="9" step="0.1" />
+                </label>
+                <label class="wi-row">
+                  <span>Stress level <strong id="wi-stress-val">Medium</strong></span>
+                  <select id="wi-stress">
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                    <option value="Very High">Very High</option>
+                  </select>
+                </label>
+              </div>
+            </article>
+
+            <article class="card span-2">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Live Model Comparison</span>
+                  <h2>Extra Trees vs Baseline Random Forest vs Cohort</h2>
+                </div>
+                <span class="hint-pill">Same input evaluated live</span>
+              </div>
+              <div id="model-compare-grid" class="compare-grid"></div>
+            </article>
+
+            <article class="card span-2">
+              <div class="card-head">
+                <div>
+                  <span class="eyebrow">Counterfactual Action Plan</span>
+                  <h2>Personalized High-Leverage Upgrades</h2>
+                </div>
+                <span class="hint-pill">Click to add directly to Goals</span>
+              </div>
+              <div class="rec-grid" id="recommendations-grid"></div>
+            </article>
+          </div>
+
+          <!-- Prediction History Table -->
+          <article class="card history-card">
+            <div class="card-head">
+              <div>
+                <span class="eyebrow">History</span>
+                <h2>Past Assessments</h2>
+              </div>
+            </div>
+            <div class="table-wrap" id="prediction-history-wrap"></div>
+          </article>
+        </section>
+
+        <!-- ===================== ANALYTICS VIEW ===================== -->
+        <section class="view" id="view-analytics" aria-label="Dataset Analytics and ML Benchmarks">
+          <div class="card filter-bar">
+            <div class="filter-title">
+              <span class="eyebrow">Real Dataset · 5,000 Students</span>
+              <h2>Cohort Explorer</h2>
+            </div>
+            <div class="filter-controls">
+              <select id="flt-academic" aria-label="Filter by academic level">
+                <option value="All">All Levels</option>
+                <option value="High School">High School</option>
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Graduate">Graduate</option>
+              </select>
+              <select id="flt-stress" aria-label="Filter by stress level">
+                <option value="All">All Stress</option>
+                <option value="Low">Low Stress</option>
+                <option value="Medium">Medium Stress</option>
+                <option value="High">High Stress</option>
+                <option value="Very High">Very High Stress</option>
+              </select>
+              <select id="flt-gender" aria-label="Filter by gender">
+                <option value="All">All Genders</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="kpi-grid" id="analytics-kpis">
+            <article class="kpi-card"><span class="kpi-label">Cohort Size</span><div class="kpi-val" id="an-count">—</div><p class="kpi-foot">Cleaned records</p></article>
+            <article class="kpi-card"><span class="kpi-label">Avg Wellness Score</span><div class="kpi-val"><span id="an-avg-score">—</span><small>/10</small></div><p class="kpi-foot">Median <span id="an-med-score">—</span></p></article>
+            <article class="kpi-card"><span class="kpi-label">Avg Screen Time</span><div class="kpi-val"><span id="an-avg-screen">—</span><small>hrs</small></div><p class="kpi-foot"><span id="an-avg-unlocks">—</span> unlocks/day</p></article>
+            <article class="kpi-card"><span class="kpi-label">High / Very High Stress</span><div class="kpi-val"><span id="an-high-stress">—</span><small>%</small></div><p class="kpi-foot">Avg sleep <span id="an-avg-sleep">—</span>h</p></article>
+          </div>
+
+          <div class="analytics-grid">
+            <article class="card">
+              <div class="card-head"><div><span class="eyebrow">Distribution</span><h3>Mental Health Score Histogram</h3></div></div>
+              <div class="chart-box" id="an-histogram-chart"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><div><span class="eyebrow">Drivers</span><h3>Pearson Correlation with Score</h3></div></div>
+              <div class="chart-box" id="an-correlation-chart"></div>
+            </article>
+            <article class="card span-2">
+              <div class="card-head">
+                <div><span class="eyebrow">Relationship</span><h3>Screen Time vs Mental Health Score</h3></div>
+                <div class="legend-inline">
+                  <span><i class="dot teal"></i>Low/Med Stress</span>
+                  <span><i class="dot coral"></i>High/Very High Stress</span>
+                  <span><i class="dot amber"></i>Your Latest Reading</span>
+                </div>
+              </div>
+              <div class="chart-box chart-tall" id="an-scatter-chart"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><div><span class="eyebrow">Platforms</span><h3>Average Score by Platform</h3></div></div>
+              <div class="chart-box" id="an-platform-chart"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><div><span class="eyebrow">Interaction Matrix</span><h3>Stress × Sleep Hours Heatmap</h3></div></div>
+              <div class="chart-box" id="an-heatmap-chart"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><div><span class="eyebrow">Model Explainability</span><h3>Global Feature Importance</h3></div></div>
+              <div class="chart-box" id="an-importance-chart"></div>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">5-Fold Cross Validation</span><h3>ML Model Leaderboard</h3></div>
+                <span class="hint-pill" id="an-model-meta">—</span>
+              </div>
+              <div class="table-wrap" id="an-leaderboard-wrap"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== MOOD TRACKER VIEW ===================== -->
+        <section class="view" id="view-mood" aria-label="Daily Mood Tracker">
+          <div class="mood-grid">
+            <article class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">Check-in</span><h2>How are you feeling right now?</h2></div>
+              </div>
+              <form id="mood-form" novalidate>
+                <div class="mood-picker" id="mood-picker" role="radiogroup" aria-label="Mood rating">
+                  <button type="button" class="mood-opt" data-score="1"><span class="mood-emoji">😣</span><span>Struggling</span></button>
+                  <button type="button" class="mood-opt" data-score="2"><span class="mood-emoji">😔</span><span>Low</span></button>
+                  <button type="button" class="mood-opt" data-score="3"><span class="mood-emoji">😐</span><span>Okay</span></button>
+                  <button type="button" class="mood-opt" data-score="4"><span class="mood-emoji">🙂</span><span>Good</span></button>
+                  <button type="button" class="mood-opt" data-score="5"><span class="mood-emoji">😄</span><span>Thriving</span></button>
+                </div>
+                <input type="hidden" id="mood-score" value="4" />
+
+                <div class="grid-2" style="margin-top:18px;">
+                  <div class="field">
+                    <label for="mood-energy">Energy level <span class="live-val" id="mood-energy-val">3/5</span></label>
+                    <input type="range" id="mood-energy" min="1" max="5" step="1" value="3" />
+                  </div>
+                  <div class="field">
+                    <label for="mood-stress">Stress level</label>
+                    <select id="mood-stress">
+                      <option value="Low">Low</option>
+                      <option value="Medium" selected>Medium</option>
+                      <option value="High">High</option>
+                      <option value="Very High">Very High</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-top:16px;">
+                  <label>Emotions (optional)</label>
+                  <div class="chip-grid" id="emotion-chips">
+                    <button type="button" class="tag-chip" data-emotion="Calm">Calm</button>
+                    <button type="button" class="tag-chip" data-emotion="Focused">Focused</button>
+                    <button type="button" class="tag-chip" data-emotion="Grateful">Grateful</button>
+                    <button type="button" class="tag-chip" data-emotion="Energized">Energized</button>
+                    <button type="button" class="tag-chip" data-emotion="Tired">Tired</button>
+                    <button type="button" class="tag-chip" data-emotion="Anxious">Anxious</button>
+                    <button type="button" class="tag-chip" data-emotion="Overwhelmed">Overwhelmed</button>
+                    <button type="button" class="tag-chip" data-emotion="Lonely">Lonely</button>
+                  </div>
+                </div>
+
+                <div class="field" style="margin-top:16px;">
+                  <label for="mood-note">Quick note</label>
+                  <textarea id="mood-note" rows="3" maxlength="600" placeholder="What influenced your mood today?"></textarea>
+                </div>
+
+                <div class="form-actions" style="justify-content:flex-end;">
+                  <button type="submit" class="btn btn-primary" id="mood-submit-btn">Save Check-in</button>
+                </div>
+              </form>
+            </article>
+
+            <div class="mood-side">
+              <article class="card">
+                <div class="card-head">
+                  <div><span class="eyebrow">Monthly Calendar</span><h3 id="mood-cal-title">This Month</h3></div>
+                  <div class="cal-nav">
+                    <button type="button" class="chip-btn" id="cal-prev-btn" aria-label="Previous month">‹</button>
+                    <button type="button" class="chip-btn" id="cal-next-btn" aria-label="Next month">›</button>
+                  </div>
+                </div>
+                <div class="cal-weekdays"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+                <div id="mood-calendar" class="mood-calendar-month"></div>
+                <div id="mood-day-detail" class="day-detail" hidden></div>
+              </article>
+              <article class="card">
+                <div class="card-head">
+                  <div><span class="eyebrow">Weekly Patterns</span><h3>Mood by Day of Week</h3></div>
+                  <span class="hint-pill" id="mood-wow-pill">—</span>
+                </div>
+                <div class="pattern-pills" id="mood-pattern-pills"></div>
+                <div class="chart-box" id="mood-weekday-chart"></div>
+              </article>
+            </div>
+
+            <article class="card span-2">
+              <div class="card-head"><div><span class="eyebrow">Trend</span><h3>Mood vs Energy Over Time</h3></div></div>
+              <div class="chart-box" id="mood-trend-chart"></div>
+            </article>
+
+            <article class="card span-2">
+              <div class="card-head"><div><span class="eyebrow">Archive</span><h3>Recent Mood Logs</h3></div></div>
+              <div id="mood-history-list" class="log-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== JOURNAL VIEW ===================== -->
+        <section class="view" id="view-journal" aria-label="Daily Reflection Journal">
+          <div class="journal-grid">
+            <article class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">Reflection Studio</span><h2 id="journal-form-heading">New Journal Entry</h2></div>
+                <button type="button" class="chip-btn" id="new-prompt-btn">↻ Prompt</button>
+              </div>
+              <div class="prompt-banner" id="journal-prompt-banner"></div>
+              <form id="journal-form" novalidate>
+                <input type="hidden" id="journal-edit-id" value="" />
+                <div class="field">
+                  <label for="journal-title">Title</label>
+                  <input type="text" id="journal-title" maxlength="120" required placeholder="e.g. Evening reset after labs" />
+                  <span class="err-msg"></span>
+                </div>
+                <div class="field" style="margin-top:14px;">
+                  <label for="journal-content">Your thoughts <span class="live-val" id="journal-word-count">0 words</span></label>
+                  <textarea id="journal-content" rows="8" maxlength="6000" required placeholder="Write freely—your entry is analyzed locally for emotional tone and stored privately on this machine."></textarea>
+                  <span class="err-msg"></span>
+                </div>
+                <div class="field" style="margin-top:14px;">
+                  <label for="journal-tags">Tags (comma separated)</label>
+                  <input type="text" id="journal-tags" placeholder="gratitude, exams, sleep" />
+                </div>
+                <div class="form-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" id="journal-cancel-edit" hidden>Cancel Edit</button>
+                  <button type="submit" class="btn btn-primary" id="journal-submit-btn">Save &amp; Analyze</button>
+                </div>
+              </form>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">Archive</span><h2>Your Entries</h2></div>
+                <input type="search" id="journal-search" class="compact-search" placeholder="Search entries…" aria-label="Search journal entries" />
+              </div>
+              <div id="journal-list" class="journal-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== WELLNESS GOALS & BREATHING VIEW ===================== -->
+        <section class="view" id="view-wellness" aria-label="Wellness Goals and Guided Breathing">
+          <div class="wellness-grid">
+            <article class="card">
+              <div class="card-head">
+                <div><span class="eyebrow">Habit Builder</span><h2>Daily Wellness Goals</h2></div>
+                <span class="hint-pill" id="goals-summary-pill">0 done today</span>
+              </div>
+              <form id="goal-form" class="goal-add-form" novalidate>
+                <input type="text" id="goal-title" maxlength="100" required placeholder="e.g. No phone 45m before bed" />
+                <select id="goal-category" aria-label="Goal category">
+                  <option value="Sleep">Sleep</option>
+                  <option value="Digital Detox">Digital Detox</option>
+                  <option value="Fitness">Fitness</option>
+                  <option value="Study">Study</option>
+                  <option value="Mindfulness">Mindfulness</option>
+                  <option value="Stress">Stress</option>
+                </select>
+                <button type="submit" class="btn btn-primary btn-sm">Add</button>
+              </form>
+              <div id="goals-list" class="goals-list"></div>
+            </article>
+
+            <article class="card breathing-card">
+              <div class="card-head">
+                <div><span class="eyebrow">Nervous System Reset</span><h2>Guided Breathing Studio</h2></div>
+              </div>
+              <div class="breath-modes" id="breath-modes">
+                <button type="button" class="chip-btn active" data-mode="calm478">4-7-8 Calm</button>
+                <button type="button" class="chip-btn" data-mode="box">Box 4-4-4-4</button>
+                <button type="button" class="chip-btn" data-mode="energize">Energize 4-2-4-2</button>
+              </div>
+              <div class="breath-stage">
+                <div class="breath-orb" id="breath-orb">
+                  <div class="breath-inner">
+                    <span id="breath-phase">Ready</span>
+                    <strong id="breath-count">—</strong>
+                  </div>
+                </div>
+              </div>
+              <p class="breath-desc" id="breath-desc">Inhale 4s · Hold 7s · Exhale 8s — lowers heart rate and quiets anxious thoughts.</p>
+              <div class="breath-controls">
+                <button type="button" class="btn btn-primary" id="breath-toggle-btn">Start Session</button>
+                <span class="hint-pill" id="breath-cycles">0 cycles</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== AI COACH VIEW ===================== -->
+        <section class="view" id="view-coach" aria-label="AI Mental Wellness Coach">
+          <div class="coach-layout">
+            <article class="card coach-card">
+              <div class="coach-head">
+                <div class="coach-identity">
+                  <div class="coach-avatar" aria-hidden="true">✦</div>
+                  <div>
+                    <h2>Mansik AI Coach</h2>
+                    <span id="coach-mode-label">Context-aware wellness companion</span>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" id="chat-clear-btn">New Chat</button>
+              </div>
+
+              <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+              <div class="quick-prompts" id="quick-prompts">
+                <button type="button" class="chip-btn" data-prompt="Explain my latest mental health score and how to improve it">Explain my score</button>
+                <button type="button" class="chip-btn" data-prompt="Help me sleep better tonight">Sleep tips</button>
+                <button type="button" class="chip-btn" data-prompt="I feel anxious and overwhelmed right now">Calm anxiety</button>
+                <button type="button" class="chip-btn" data-prompt="How can I cut down doomscrolling and phone unlocks?">Digital detox</button>
+                <button type="button" class="chip-btn" data-prompt="I'm struggling with exam stress and focus">Study focus</button>
+              </div>
+
+              <form id="chat-form" class="chat-input-bar" novalidate>
+                <input type="text" id="chat-input" maxlength="1500" placeholder="Ask about your score, sleep, stress, focus, or habits…" autocomplete="off" />
+                <button type="submit" class="btn btn-primary" id="chat-send-btn">Send</button>
+              </form>
+            </article>
+
+            <aside class="card coach-side">
+              <div class="card-head" style="margin-bottom:10px;">
+                <div><span class="eyebrow">Chat History</span><h3>Conversations</h3></div>
+                <button type="button" class="chip-btn" id="chat-new-thread-btn">+ New</button>
+              </div>
+              <div id="chat-threads-list" class="threads-list"></div>
+
+              <span class="eyebrow" style="margin-top:14px;display:block;">Live Context</span>
+              <h3 style="margin-bottom:6px;">What I Can See</h3>
+              <div id="coach-context-list" class="context-list"></div>
+              <div class="safety-box">
+                <strong>Need urgent human support?</strong>
+                <p>India Tele-MANAS: <b>14416</b> · US/Canada: <b>988</b> · UK: <b>116 123</b>. Mansik AI is a wellness tool, not medical care.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <button type="button" class="mnav-btn active" data-route="overview"><span>Home</span></button>
+    <button type="button" class="mnav-btn" data-route="predictor"><span>Predict</span></button>
+    <button type="button" class="mnav-btn" data-route="analytics"><span>Data</span></button>
+    <button type="button" class="mnav-btn" data-route="mood"><span>Mood</span></button>
+    <button type="button" class="mnav-btn" data-route="journal"><span>Journal</span></button>
+    <button type="button" class="mnav-btn" data-route="coach"><span>AI</span></button>
+  </nav>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <!-- Auth & Private Profile Modal -->
+  <div class="modal-backdrop" id="auth-modal" hidden>
+    <div class="modal-card modal-wide" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="card-head" style="margin-bottom:12px;">
+        <div>
+          <span class="eyebrow">Private Account</span>
+          <h3 id="auth-modal-title">Sign In to Mansik AI</h3>
+        </div>
+        <button type="button" class="del-icon-btn" id="auth-close-btn" aria-label="Close modal">×</button>
+      </div>
+
+      <div id="auth-forms-wrap">
+        <div class="auth-tabs">
+          <button type="button" class="chip-btn active" id="tab-login">Sign In</button>
+          <button type="button" class="chip-btn" id="tab-register">Create Account</button>
+        </div>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input type="text" id="login-email" autocomplete="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" autocomplete="current-password" required placeholder="Your password" />
+          </div>
+          <p class="auth-err" id="login-err"></p>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Sign In</button>
+        </form>
+
+        <form id="register-form" class="auth-form" hidden novalidate>
+          <div class="field">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" autocomplete="name" required placeholder="Rahul Singh" />
+          </div>
+          <div class="field">
+            <label for="reg-email">Email</label>
+            <input type="text" id="reg-email" autocomplete="email" required placeholder="you@example.com" />
+          </div>
+          <div class="field">
+            <label for="reg-password">Password (min 8 characters)</label>
+            <input type="password" id="reg-password" autocomplete="new-password" required placeholder="At least 8 characters" />
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="reg-migrate" checked />
+            <span>Import my current Guest predictions, moods &amp; journals</span>
+          </label>
+          <p class="auth-err" id="reg-err"></p>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Create Private Account</button>
+        </form>
+      </div>
+
+      <div id="profile-wrap" hidden>
+        <form id="profile-form" class="auth-form" novalidate>
+          <div class="field">
+            <label for="prof-name">Display Name</label>
+            <input type="text" id="prof-name" required />
+          </div>
+          <div class="field">
+            <label for="prof-email">Email (read-only)</label>
+            <input type="text" id="prof-email" disabled />
+          </div>
+          <div class="field">
+            <label for="prof-focus">Wellness Focus Goal</label>
+            <input type="text" id="prof-focus" placeholder="e.g. Better sleep before exams" />
+          </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="prof-sleep">Sleep Target (hrs)</label>
+              <input type="number" id="prof-sleep" min="4" max="12" step="0.5" />
+            </div>
+            <div class="field">
+              <label for="prof-screen">Screen Limit (hrs)</label>
+              <input type="number" id="prof-screen" min="0.5" max="12" step="0.5" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="prof-academic">Academic Level</label>
+            <select id="prof-academic">
+              <option value="High School">High School</option>
+              <option value="Undergraduate">Undergraduate</option>
+              <option value="Graduate">Graduate</option>
+            </select>
+          </div>
+          <div class="modal-actions" style="justify-content:space-between;margin-top:6px;">
+            <button type="button" class="btn btn-soft" id="logout-btn">Sign Out</button>
+            <button type="submit" class="btn btn-primary">Save Profile</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div class="modal-backdrop" id="confirm-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <h3 id="confirm-title">Clear all local data?</h3>
+      <p id="confirm-copy">This permanently removes saved predictions, mood logs, journal entries, goals, and chat history from SQLite.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-soft" id="confirm-cancel">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirm-ok">Yes, Clear Data</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/charts.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
